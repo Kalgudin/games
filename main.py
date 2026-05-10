@@ -13,7 +13,7 @@ class MainMenu:
 
         self.selected_color = BLUE
         self.characters = {
-            "Синий бегун": BLUE,
+            "Синий чел": BLUE,
             "Красный спринтер": RED,
             "Зелёный прыгун": GREEN
         }
